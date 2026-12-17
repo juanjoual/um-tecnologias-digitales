@@ -36,11 +36,11 @@ table.precios td:last-child { color: var(--texto-suave); }
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Tecnologías digitales · Tema 1
+Tecnologías digitales
+
+## Tema 1 · Bienvenida
 
 # Tu cuenta de la UAL
-
-## Lo que os da gratis por estar matriculados, y cómo activarla
 
 Universidad de Mayores · Universidad de Almería
 

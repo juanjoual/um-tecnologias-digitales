@@ -46,13 +46,13 @@ footer: 'Tecnologías digitales · Universidad de Mayores · UAL'
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Parte 2
+Tecnologías digitales
 
-## Tema 2 · Inteligencia artificial
+## Tema 2 · Inteligencia artificial · Parte 2
 
 # Modelos y manos a la obra
 
-Tecnologías digitales · Universidad de Mayores · Universidad de Almería
+Universidad de Mayores · Universidad de Almería
 
 ---
 

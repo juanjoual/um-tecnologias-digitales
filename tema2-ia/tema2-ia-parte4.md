@@ -25,13 +25,13 @@ footer: 'Tecnologías digitales · Universidad de Mayores · UAL'
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Parte 4
+Tecnologías digitales
 
-## Tema 2 · Inteligencia artificial
+## Tema 2 · Inteligencia artificial · Parte 4
 
 # Riesgos de la IA
 
-Tecnologías digitales · Universidad de Mayores · Universidad de Almería
+Universidad de Mayores · Universidad de Almería
 
 ---
 

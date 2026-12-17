@@ -22,11 +22,11 @@ section.pasos .fuentes { margin-top: 18px !important; }
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Tecnologías digitales · Tema 1
+Tecnologías digitales
+
+## Tema 1 · Bienvenida
 
 # Vuestras dudas
-
-## Respuestas a lo que nos habéis preguntado en clase
 
 Universidad de Mayores · Universidad de Almería
 

@@ -3,7 +3,7 @@ marp: true
 theme: ual
 lang: es
 size: 16:9
-title: 'Presentación del equipo docente'
+title: 'El equipo docente'
 description: 'Tecnologías digitales: usos, oportunidades y riesgos'
 header: 'Tecnologías digitales: usos, oportunidades y riesgos'
 footer: 'Universidad de Mayores · UAL'
@@ -63,11 +63,13 @@ section.ficha h1::after { margin-top: 16px; }
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
+Tecnologías digitales
+
+## Tema 1 · Bienvenida
+
+# El equipo docente
+
 Universidad de Mayores · Universidad de Almería
-
-# Presentación del equipo docente
-
-## Tecnologías digitales: usos, oportunidades y riesgos
 
 ---
 
