@@ -4,7 +4,7 @@ theme: ual
 lang: es
 size: 16:9
 paginate: true
-title: Tema 3 · La nube
+title: Tema 3 · La nube · Introducción a la nube
 description: Universidad de Mayores · Universidad de Almería · Tecnologías digitales, usos, oportunidades y riesgos
 header: 'Tema 3 · La nube'
 footer: 'Tecnologías digitales · Universidad de Mayores · UAL'
@@ -50,11 +50,11 @@ table.servicios img { height: 28px; vertical-align: -5px; margin-right: 8px; }
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Tecnologías digitales · Tema 3
+Tecnologías digitales
 
-# La nube
+## Tema 3 · La nube
 
-## Qué es, vuestras fotos a salvo y los papeles de casa
+# Introducción a la nube
 
 Universidad de Mayores · Universidad de Almería
 

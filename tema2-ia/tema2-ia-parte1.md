@@ -14,13 +14,13 @@ footer: 'Tecnologías digitales · Universidad de Mayores · UAL'
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Tecnologías digitales · Tema 2
+Parte 1
 
-# Inteligencia artificial
+## Tema 2 · Inteligencia artificial
 
-## Parte 1 · Qué es la IA y cómo funciona
+# Qué es la IA y cómo funciona
 
-Universidad de Mayores · Universidad de Almería
+Tecnologías digitales · Universidad de Mayores · Universidad de Almería
 
 ---
 
