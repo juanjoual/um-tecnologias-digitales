@@ -16,7 +16,7 @@ footer: 'Tecnologías digitales · Universidad de Mayores · UAL'
 
 Tecnologías digitales · Tema 2
 
-# Inteligencia artificial, sin miedo y con cabeza
+# Inteligencia artificial
 
 ## Parte 1 · Qué es la IA y cómo funciona
 
